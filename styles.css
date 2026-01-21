@@ -1,0 +1,93 @@
+h1, h2, h3,h4,h5{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: lightseagreen;
+    font-size: large;
+}
+p{font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+
+}
+header{
+    background-color: lightslategray;
+    text-align: center;
+    padding: 10px;
+    
+
+}
+footer{
+   background-color: lightslategray; 
+   text-align: center;
+   padding: 10px;
+}
+nav{
+    overflow: hidden;
+    background-color: bisque;
+}
+nav a {
+    float: left;
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+nav a:hover{
+    background-color: darksalmon;
+    color: black;
+}
+/* formatting hero section */
+.hero{
+min-height: 100vh;
+background: linear-gradient(
+    rgba(0,0,0,0.6) ,
+    rgba(0,0,0,0.6)
+),
+url("healtheducation.jpg");
+background-size: cover;
+background-position: center;
+display:flex;
+align-items: center;
+text-align: center;
+padding: 40px 20px;
+}
+.hero-content{
+    max-width: 800px;
+    color: white;
+
+}
+.hero h2{
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+.hero h3{
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 20px;
+    color: white;
+}
+.hero p{
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color:white;
+}
+
+.hero-buttons {
+ display: flex;
+ gap: 15px;
+ justify-content: center;
+ flex-wrap: wrap;
+ color: beige;
+}
+form{
+    margin: 40px;
+}
+input[type="text"],
+input[type="email"],
+textarea{
+    display: block;
+    padding: 10px;
+    width: 80%;
+    font-family: monospace;
+    text-transform: uppercase;
+}
